@@ -1,6 +1,6 @@
 # k-sim-soft
 
-K1513 · 柔体近似 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1513 · 柔体近似 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 纯 K 柔体网格弹性应变限制求解器，计算相对形变千分比、在最大允许应变内保持体积近似并拒绝断裂越界。
 
@@ -11,7 +11,7 @@ K1513 · 柔体近似 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import sim_soft;`：
 
 ```sh
-k add kense-labs/k-sim-soft --version "^0.1.0"
+k add kense-labs/k-sim-soft --version "^0.1.1"
 k lock
 k audit
 ```
