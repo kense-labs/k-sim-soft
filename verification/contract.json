@@ -1,0 +1,8 @@
+{
+  "scope": "纯 K 柔体网格弹性应变限制求解器，计算相对形变千分比、在最大允许应变内保持体积近似并拒绝断裂越界。",
+  "domain": "原长、目标形变长度与最大允许应变(0..500)共 24 组柔体形变验证。",
+  "mutant": [
+    "    if strain_milli > req.max_strain_milli {",
+    "    if strain_milli > req.max_strain_milli + 300 {"
+  ]
+}
