@@ -1,4 +1,4 @@
-namespace core;
+namespace sim_soft_core;
 
 import std;
 

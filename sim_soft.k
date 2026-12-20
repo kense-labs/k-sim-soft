@@ -1,7 +1,7 @@
 namespace sim_soft;
 
 import std;
-import .internal.core;
+import .internal.sim_soft_core;
 
 struct SoftSpec {
     rest_len:         i64 = 100,
@@ -27,7 +27,7 @@ fn deform_mesh(req: SoftSpec&) -> SoftResult {
     if req.rest_len <= 0 || req.cur_len <= 0 || req.max_strain_milli < 0 {
         return SoftResult { ok: false, rc: 1, .. };
     }
-    let strain_milli = core::strain_ratio_milli(req.rest_len, req.cur_len);
+    let strain_milli = sim_soft_core::strain_ratio_milli(req.rest_len, req.cur_len);
     if strain_milli > req.max_strain_milli {
         return SoftResult { ok: false, rc: 2, .. };
     }
