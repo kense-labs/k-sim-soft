@@ -16,14 +16,14 @@ struct SoftResult {
     transverse_scale_milli: i64  = 0,
 }
 
-fn soft_diagnostic(rc: i64) -> const u8[:] {
+inline fn soft_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_mesh_lengths"; }
     if rc == 2 { return "elastic_strain_limit_exceeded"; }
     return "unknown_error";
 }
 
-fn deform_mesh(req: SoftSpec&) -> SoftResult {
+inline fn deform_mesh(req: SoftSpec&) -> SoftResult {
     if req.rest_len <= 0 || req.cur_len <= 0 || req.max_strain_milli < 0 {
         return SoftResult { ok: false, rc: 1, .. };
     }
